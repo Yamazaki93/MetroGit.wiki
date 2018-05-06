@@ -1,2 +1,25 @@
-# FAQ
-You can find useful information here
+You can find useful information here about this app
+
+# General
+## How can I get update?
+Currently, the app checks for update automatically when it starts. To install, click the alert titled "Update Available" when it pops up and the download/installation will begin automatically.
+## Where is this app install to?
+In case you need to find it, it's under `C:\Users\{Your User Name}\AppData\Local\Programs\metrogit`.
+## Where are the settings stored?
+The application settings are stored in `C:\Users\{Your User Name}\MetroGit` except for your passwords, see the Security section for details.
+
+# Using The App
+## I am getting "Timeout" error
+Please reload the app by pressing `F5` and try again. If this keeps happening, check out the Issues section to see if it's reported as a bug.
+## It prompts me for credential randomly even after I entered it already
+Sometimes the app might have the old credential after you switch repository. If it keeps happening, try restarting the app or press `F5` to reload the page
+
+# Security
+## It asks me for my password, is it safe?
+MetroGit stores your password and API keys with your PC's built in password manager (in windows, it's Credential Manager. in Mac, it's Keychain Access) so they are never stored in plain text. For better security, consider generating unique API keys for MetroGit. Your username is stored in plain text in the application's settings folder.
+## Where can I see the stored credentials?
+Your passwords, API keys and other sensitive information you entered in the settings page are stored with Windows Credential Manager. To see what's stored, go to Control Panel -> User Accounts -> Credential Manager and all the stored information will have account name starting with `MetroGit`.
+## Can I delete stored passwords?
+Yes, you can clear all stored passwords and API keys through MetroGit's Settings (the cog icon) -> General or delete them directly from Credential Manager.
+## I've found a security issue!
+Please post it in Issues section and they will be addressed.
