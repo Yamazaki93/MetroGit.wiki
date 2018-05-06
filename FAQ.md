@@ -9,6 +9,8 @@ In case you need to find it, it's under `C:\Users\{Your User Name}\AppData\Local
 The application settings are stored in `C:\Users\{Your User Name}\MetroGit` except for your passwords, see the Security section for details.
 
 # Using The App
+## Can I use it with Github?
+Yes! Although it's not a Github App (yet), you can use MetroGit with Github (or other online git service) by using an Github API token when prompted for password. The API token will need to have Repo permission. And we are working on getting the app to work with Github OAuth.
 ## I am getting "Timeout" error
 Please reload the app by pressing `F5` and try again. If this keeps happening, check out the Issues section to see if it's reported as a bug.
 ## It prompts me for credential randomly even after I entered it already
