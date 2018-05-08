@@ -18,7 +18,7 @@ Sometimes the app might have the old credential after you switch repository. If 
 
 # Security
 ## It asks me for my password, is it safe?
-We try! MetroGit stores your password and API keys with your PC's built in password manager (in windows, it's Credential Manager. in Mac, it's Keychain Access) so they are never stored in plain text. It only uses these information for authentication purposes. For better security, consider generating unique API keys for MetroGit. Your username is stored in plain text in the application's settings folder.
+MetroGit stores your password and API keys with your PC's built in password manager (in windows, it's Credential Manager. in Mac, it's Keychain Access) so they are never stored in plain text. It only uses these information for authentication purposes. For better security, consider generating unique API keys for MetroGit. Your username is stored in plain text in the application's settings folder.
 ## Where can I see the stored credentials?
 To see what's stored:
  - (on Windows) Go to Control Panel -> User Accounts -> Credential Manager and all stored information will have account name starting with `MetroGit`.
