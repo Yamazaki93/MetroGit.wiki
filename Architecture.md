@@ -17,5 +17,7 @@ The angular frontend separates into different modules that deal with separate ar
  - `JIRA` module deals with JIRA operations, all JIRA related components, services lives here
  - `Infrastructure` module provides services and components to other modules. An example would be the `electron-service` where electron's IPC capability is wrapped in angular service
 
+For more on the frontend, take a look at the [wiki page](https://github.com/Yamazaki93/MetroGit/wiki/Frontend)
+
 ### Backend
 The backend code handles all the operations relating to repository and sends requests to various integration services, they are just straight JS module that are all hooked up in `main.js`
