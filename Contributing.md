@@ -16,3 +16,10 @@ The following tasks are always welcomed and you don't need to open a separate is
 
  - Add tests (provided that the test are testing meaningful areas)
  - Documentation (either to the wiki page, or in the code base)
+
+## Branches
+You are encouraged to work on an issue on a separate branch, then open a PR to develop. The following branches are always maintained.
+
+ - master: Current master branch, cannot be pushed to without opening PR.
+ - develop: Main develop branch, PR from feature/issue branches are preferred over directly pushing to develop.
+ - patch: For upcoming patch release of the current version.
