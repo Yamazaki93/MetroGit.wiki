@@ -2,11 +2,11 @@ You can find useful information here about this app
 
 # General
 ## How can I get update?
-Currently, the app checks for update automatically when it starts. To install, click the alert titled "Update Available" when it pops up and the download/installation will begin automatically.
+MetroGit checks for update automatically when it starts. To install, click the alert titled "Update Available" when it pops up and the download/installation will begin automatically. Also, you can go to Settings -> Update page to manually check for and download update
 ## Where is this app install to?
-In case you need to find it, it's under `C:\Users\{Your User Name}\AppData\Local\Programs\metrogit`.
+In case you need to find it, it's under `C:\Users\{Your User Name}\AppData\Local\Programs\metrogit` on Windows machines.
 ## Where are the settings stored?
-The application settings are stored in `C:\Users\{Your User Name}\MetroGit` except for your passwords, see the Security section for details.
+The application settings are stored in `C:\Users\{Your User Name}\MetroGit` (for Windows) and `{Your Home Directory}/MetroGit` (for Mac) except for your passwords, see the Security section for details.
 
 # Using The App
 ## Can I use it with Github?
