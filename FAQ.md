@@ -1,5 +1,8 @@
 You can find useful information here about this app
 
+# Known Issues
+## Sometimes MetroGit Indicates Whole File In Unstaged Changes As Added Even Though I Just Modified The File
+Try staging the whole file and unstage it then it should be back to normal
 # General
 ## How can I get update?
 MetroGit checks for update automatically when it starts. To install, click the alert titled "Update Available" when it pops up and the download/installation will begin automatically. Also, you can go to Settings -> Update page to manually check for and download update
